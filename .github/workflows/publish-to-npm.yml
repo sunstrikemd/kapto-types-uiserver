@@ -25,4 +25,6 @@ jobs:
           npx npm-install-peers
           npm run build
 
-      - uses: JS-DevTools/npm-publish@v4
+      - name: Publish
+        run: |
+          npm stage publish
